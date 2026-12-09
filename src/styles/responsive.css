@@ -1,0 +1,21 @@
+
+/* Tablets */
+@media (max-width: 900px) {
+  :root {
+    --spacing-3xl: 72px;
+    --container-width: 100%;
+  }
+}
+
+/* Mobile phones */
+@media (max-width: 600px) {
+  :root {
+    --spacing-xl: 32px;
+    --spacing-2xl: 48px;
+    --spacing-3xl: 56px;
+  }
+
+  html {
+    scroll-padding-top: 75px;
+  }
+}

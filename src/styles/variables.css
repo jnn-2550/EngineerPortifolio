@@ -1,0 +1,53 @@
+
+/* =================================
+   DARK THEME (DEFAULT)
+================================= */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+
+  --background-color: #0b0d12;
+  --section-background: #10131a;
+
+  --card-background: #171b24;
+  --card-hover: #202633;
+
+  --text-color: #f4f5f7;
+  --secondary-text: #a1a8b5;
+
+  --accent-color: #c5f467;
+  --accent-hover: #b0e34d;
+
+  --border-color: rgba(255, 255, 255, 0.1);
+
+  --navbar-background: rgba(11, 13, 18, 0.9);
+
+  --shadow-color: rgba(0, 0, 0, 0.3);
+}
+
+/* =================================
+   LIGHT THEME
+================================= */
+
+[data-theme="light"] {
+  color-scheme: light;
+
+  --background-color: #f8f9fc;
+  --section-background: #eef1f7;
+
+  --card-background: #ffffff;
+  --card-hover: #f0f3f8;
+
+  --text-color: #171923;
+  --secondary-text: #626b7b;
+
+  --accent-color: #789d22;
+  --accent-hover: #63851a;
+
+  --border-color: rgba(0, 0, 0, 0.1);
+
+  --navbar-background: rgba(248, 249, 252, 0.92);
+
+  --shadow-color: rgba(0, 0, 0, 0.08);
+}
